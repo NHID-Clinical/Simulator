@@ -43,3 +43,8 @@ Then visit <http://127.0.0.1:8000/index.html>.
 ## Author
 
 Brianna Baynard · [LinkedIn](https://www.linkedin.com/in/brianna-baynard) · [NHID-Clinical](https://nhid-clinical.org)
+
+
+## 2027 regulatory updates
+
+[2027 regulatory training note — use-case classification and voice-agent governance.](https://nhid-clinical.github.io/Simulator/2027-regulatory-watch.html)
